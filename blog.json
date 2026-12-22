@@ -1,7 +1,7 @@
 {
   "app": "drishan",
-  "repo": "myind-ai/drishan-blog",
-  "origin": "https://myind-ai.github.io",
+  "repo": "myindai/drishan-blog",
+  "origin": "https://myindai.github.io",
   "base": "/drishan-blog/",
   "hub": "/drishan-blog/",
   "name": "Drishan",
@@ -27,7 +27,7 @@
     ],
     [
       "Source on GitHub",
-      "https://github.com/myind-ai/drishan-blog"
+      "https://github.com/myindai/drishan-blog"
     ]
   ],
   "legal": [
@@ -46,27 +46,27 @@
   "family": [
     [
       "Find and look after the files on your phone (Myind)",
-      "https://myind-ai.github.io/myind-blog/"
+      "https://myindai.github.io/myind-blog/"
     ],
     [
       "Speaking practice you can do alone (Unmute)",
-      "https://myind-ai.github.io/unmute-blog/"
+      "https://myindai.github.io/unmute-blog/"
     ],
     [
       "Resumes and interviews, step by step (Kaabil AI)",
-      "https://myind-ai.github.io/kaabil-blog/"
+      "https://myindai.github.io/kaabil-blog/"
     ],
     [
       "Habits and reminders that hold up (Relog)",
-      "https://myind-ai.github.io/relog-blog/"
+      "https://myindai.github.io/relog-blog/"
     ],
     [
       "Find customers by being useful (OpenReply)",
-      "https://myind-ai.github.io/openreply-blog/"
+      "https://myindai.github.io/openreply-blog/"
     ],
     [
       "Alternate history and shared stories (WhatIf)",
-      "https://myind-ai.github.io/whatif-blog/"
+      "https://myindai.github.io/whatif-blog/"
     ]
   ],
   "indexnow": "2b6ccc370d7d06911e7575e151e05dbb"
