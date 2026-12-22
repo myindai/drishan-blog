@@ -1,0 +1,73 @@
+{
+  "app": "drishan",
+  "repo": "myind-ai/drishan-blog",
+  "origin": "https://myind-ai.github.io",
+  "base": "/drishan-blog/",
+  "hub": "/drishan-blog/",
+  "name": "Drishan",
+  "title": "Manga, manhwa and manhua, explained",
+  "description": "Plain guides to the words, formats and customs of manga, manhwa and manhua.",
+  "job": "Hear your comics read aloud",
+  "text": "Open a manga, manhwa or manhua chapter and press play. Each character gets a voice, and the spoken word lights up on the picture.",
+  "site": "https://drishan.myind.ai",
+  "store": "https://apps.apple.com/app/id6831733702",
+  "get": [
+    "Get the app",
+    "https://apps.apple.com/app/id6831733702"
+  ],
+  "getLong": "Get it on the App Store",
+  "nav": [
+    [
+      "Articles",
+      "/drishan-blog/"
+    ],
+    [
+      "About the app",
+      "https://drishan.myind.ai"
+    ],
+    [
+      "Source on GitHub",
+      "https://github.com/myind-ai/drishan-blog"
+    ]
+  ],
+  "legal": [
+    [
+      "Privacy",
+      "https://drishan.myind.ai/privacy"
+    ],
+    [
+      "Terms",
+      "https://drishan.myind.ai/terms"
+    ]
+  ],
+  "bg": "#F4F4F0",
+  "hard": true,
+  "empty": "The first ones are being written.",
+  "family": [
+    [
+      "Find and look after the files on your phone (Myind)",
+      "https://myind-ai.github.io/myind-blog/"
+    ],
+    [
+      "Speaking practice you can do alone (Unmute)",
+      "https://myind-ai.github.io/unmute-blog/"
+    ],
+    [
+      "Resumes and interviews, step by step (Kaabil AI)",
+      "https://myind-ai.github.io/kaabil-blog/"
+    ],
+    [
+      "Habits and reminders that hold up (Relog)",
+      "https://myind-ai.github.io/relog-blog/"
+    ],
+    [
+      "Find customers by being useful (OpenReply)",
+      "https://myind-ai.github.io/openreply-blog/"
+    ],
+    [
+      "Alternate history and shared stories (WhatIf)",
+      "https://myind-ai.github.io/whatif-blog/"
+    ]
+  ],
+  "indexnow": "2b6ccc370d7d06911e7575e151e05dbb"
+}
